@@ -72,10 +72,6 @@ rankup-row {
 	--row-color: var(--theme-white);
 }
 
-rankup-row > * {
-	outline: 2px var(--row-color) solid;
-}
-
 .rankup-view rankup-row.row-red {
 	--row-color: var(--theme-red);
 }
@@ -304,6 +300,8 @@ rankup-row > * {
 	display: flex;
 	flex-direction: row;
 	flex-wrap: wrap;
+	border: 2px var(--row-color) solid;
+	box-sizing: content-box;
 }
 
 .rankup-view .rankup-image {
