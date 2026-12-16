@@ -12,13 +12,13 @@
 
 /* ------------------------------- Page Header ------------------------------ */
 .form-view #form-header {
-	font: 5em var(--font-title);
+	font: 6vh var(--font-title);
 	text-align: center;
 }
 
 /* ----------------------------- Labels & Inputs ---------------------------- */
 .form-view .form-label {
-	font-size: 2em;
+	font-size: 2.4vh;
 	text-align: center;
 }
 
@@ -31,7 +31,7 @@
 
 .form-view #form-title-input {
 	height: 5%;
-	font-size: 1.5em;
+	font-size: 2vh;
 	transition:
 		border-color var(--anim-ms--norm),
 		background-color var(--anim-ms--norm),
@@ -41,6 +41,7 @@
 .form-view #form-desc-input {
 	resize: vertical;
 	height: 10%;
+	font-size: 1.5vh;
 }
 /* ------------------------------- User Images ------------------------------ */
 
@@ -79,6 +80,7 @@
 	gap: 5%;
 	justify-content: center;
 	align-items: center;
+	font-size: 1.5vh;
 }
 .form-view #upload-indicators svg {
 	height: 50%;
@@ -140,7 +142,7 @@
 .form-view #clear-uploads {
 	height: 5%;
 	width: 100%;
-	font-size: 1.5em;
+	font-size: 2vh;
 	color: inherit;
 }
 .form-view #clear-uploads:disabled {
@@ -156,7 +158,7 @@
 
 .form-view #form-submit {
 	height: 5vh;
-	font-size: 2.5em;
+	font-size: 3vh;
 	color: inherit;
 }
 .form-view #form-submit:hover {
