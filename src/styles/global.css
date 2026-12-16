@@ -70,7 +70,7 @@ body {
 	display: flex;
 	flex-direction: column;
 	justify-content: center;
-	font: bold 2.8em var(--font-text);
+	font: bold 3vh var(--font-text);
 	border-radius: 0px 0px 20px 20px;
 }
 #page-container {
